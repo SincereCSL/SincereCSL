@@ -28,11 +28,11 @@ Currently I focus on front-end engineering with TypeScript, React, and Vue. I am
 
 ## Tech Stack
 
-`JavaScript` / `TypeScript` / `React` / `Vue` / `Node.js` / `Go` / `Vite` / `Docker` / `Git` / `Claude` / `Codex CLI`
+`JavaScript` / `TypeScript` / `React` / `Vue` / `Node.js` / `Go` / `Vite` / `Docker` / `Git` / `Antigravity CLI` / `Codex CLI` / `Claude Code` 
 
 ## AI Tools
 
-`Claude` / `Codex CLI` / `ChatGPT`
+ `ChatGPT` / `Google Antigravity ` / ` Claude` 
 
 ## Projects
 
